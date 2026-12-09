@@ -1,10 +1,10 @@
 {
     "name": "RebelMyForms",
     "description": "See how visitors use the forms on your website: who starts, who submits, and which fields make them hesitate or leave.",
-    "version": "5.0.0",
+    "version": "6.0.0",
     "theme": false,
     "require": {
-        "matomo": ">=5.14.1-stable,<6.0.0-b1",
+        "matomo": ">=6.0.0-b1,<7.0.0-b1",
         "php": ">=8.3.0"
     },
     "authors": [

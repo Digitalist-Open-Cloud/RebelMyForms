@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Requires Matomo 6.
+
 ### Added
 
 - The forms of a website are tracked through the JavaScript tracker: when they are seen, started and submitted, and what happens in each field. What visitors type is not collected.
