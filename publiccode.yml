@@ -1,0 +1,44 @@
+publiccodeYmlVersion: "0"
+
+name: "Rebel My Forms"
+url: "https://github.com/Digitalist-Open-Cloud/RebelMyForms"
+platforms:
+  - web
+categories:
+  - data-analytics
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "Shows how visitors use the forms on a website: who starts, who submits, and which fields make them hesitate or leave."
+    longDescription: |
+      Rebel My Forms is a plugin for Matomo for form analytics. It reports how often each form
+      is seen, started and submitted, how long visitors spend in it, and for each field how
+      many use it, how long they stay in it, how often they change it and how often it is the
+      last field before a visitor gives up. What visitors type is never collected.
+    features:
+      - "Forms seen, started and submitted"
+      - "Time spent in a form and in each field"
+      - "The fields where visitors give up"
+      - "What visitors type is never collected"
+      - "No change to the tracking code of a website"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - en
+    - sv
